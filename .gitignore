@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+suite.md
+*.local.*
+.DS_Store
+.idea/
+.vscode/

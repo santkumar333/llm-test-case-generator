@@ -1,0 +1,20 @@
+{
+  "requirements": [
+    {
+      "id": "REQ-001",
+      "text": "The user shall be able to log in with a valid email and password."
+    },
+    {
+      "id": "REQ-002",
+      "text": "After 5 consecutive failed login attempts, the account shall be locked for 15 minutes."
+    },
+    {
+      "id": "REQ-003",
+      "text": "The system shall enforce passwords of at least 8 characters, including one number and one symbol."
+    },
+    {
+      "id": "REQ-004",
+      "text": "A logged-in session shall automatically expire after 30 minutes of inactivity."
+    }
+  ]
+}
